@@ -84,3 +84,4 @@
 * node app.js is silent on error (could simply add an else "something went wrong" block after "Happy Hopping" block)
 * can't change password
 * should node ..import.. really still listen on ports??
+* query use of valid email address as username since institution uses crsid? and shib will probably generate lookup results that may not give an email at all or a consistent one?
