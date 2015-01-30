@@ -26,8 +26,8 @@
 | Implemented || dev    || Can access extra Tenant Hosts on HTTP using client /etc/hosts ||     -     ||-
 | Implemented || dev    || Simple auth-protect to hide dev server from general public (hides buggy code, experimental/silly content etc) || [https://en.wikipedia.org/wiki/Basic_access_authentication HTTP Basic Auth] with <br/> single user/pass, not <br/> integrated with app, <br/> shouldn't interfere with <br/> Shib in future ||-
 | Implemented || dev    || Can test Tenant Student UI   ||       -     ||-
-| ''To be Tested''|| dev    || Can test Tenant Admin UI   || provision admin user, test  ||-
-| Implemented || dev    || Can test Global Admin UI   ||       -     ||-
+| Tested on Vagrant || dev    || Can test Tenant Admin UI   || - ||-
+| Pending Apache config || dev    || Can test Global Admin UI   ||       -     ||-
 | Implemented || dev    || Can use Global Admin Swagger   ||       -     ||-
 | '''In Progress''' || dev    || Fully Puppetize post-install README steps  || see separate <br/> table below      ||-
 | TODO        || dev    || Clean-up implementation ready for code review    ||    see separate <br/> table below     ||-
@@ -70,7 +70,7 @@
 '''(mostly notes-to-self for ucamrc)'''
 {|
 ! Status      !! PR     !! Description                  !! Notes               !! |-
-| TODO        || dev    || Investigate parameterising hostname config to save editing common.json || may be pointless because you have to edit anyway to change e.g. the tag for QA ||-
+| TODO        ||  -   || Is there any need to make grasshopper a service, not just an upstart script? || - ||-
 | TODO        || - || Review whether qunit blocks needed in Apache.conf (at least make them optional) ||    - ||-
 | TODO        || - || Add error message upon aborting setup-via-api.sh instead of silent abort ||    - ||-
 | TODO        || - || Investigate what apparently unused app_hosts variable is for ||    - ||-
