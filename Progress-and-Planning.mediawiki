@@ -14,6 +14,7 @@
 | TODO        || dev    || Clean-up implementation    ||    detail in separate <br/> table below     ||-
 | ---         || ---    || ---             ||    ---     ||-
 | ---         || ---    || '''TO BE SCHEDULED''' ||    ---     ||-
+| -           || -      || Allow environment to be passed in to provisioning/grasshopper/init.sh || ''trivial''     ||-
 | -           || -      || Support Nightly Builds ||    -     ||-
 | -           || -      || Support TestShib ||    -     ||-
 | -           || -      || Stop puppet agent from running ||    -     ||-
@@ -31,5 +32,6 @@
 
 {|
 ! Status      !! PR     !! Description                  !! Notes               !! |-
+| TODO        || dev    || Investigate parameterising hostname config  to save editing common.json ||    - ||-
 | TODO        || dev    || Move stuff into variables    ||    duplication, hard-coding ||-
 |}
