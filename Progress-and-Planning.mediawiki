@@ -54,18 +54,17 @@
 | if time allows|| dev    || Add future-proof instruction to get puppet to check itself ||    - ||-
 |}
 
-== Stuff for later ==
+== Minor Stuff for later ==
 
 {|
 ! Status      !! PR     !! Description                  !! Notes               !! |-
-| TODO        || - || Review whether qunit blocks needed in Apache.conf ||    - ||-
-| TODO        || - || Add error message upon aborting setup-via-api.sh ||    - ||-
+| TODO        || - || Review whether qunit blocks needed in Apache.conf (at least make them optional) ||    - ||-
+| TODO        || - || Add error message upon aborting setup-via-api.sh instead of silent abort ||    - ||-
 | TODO        || - || Investigate what apparently unused app_hosts variable is for ||    - ||-
-| TODO        || - || Disable Apache whilst import is running ||    - ||-
-| TODO        || - || Vagrant shared folders don't automount so tied to vagrant up ||    - ||-
+| TODO        || - || Disable Apache whilst import is running (because node still listens!) ||    - ||-
+| TODO        || - || Vagrant shared folders don't automount so tied to vagrant up (check if Vagrantfile has auto-mount option) ||    - ||-
 | TODO        || - || Review overlap between bin/apply.sh and provisioning/common.sh ||    - ||-
 | TODO        || - || Review multiple references to git repo URLs as defaults ||    - ||-
-
 |}
 
 == Feedback for fronteerio ==
