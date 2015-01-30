@@ -50,4 +50,25 @@
 | TODO        || dev    || Automate README: optionally run setup-via-api.sh || configure in env, touch done file ||-
 | TODO        || dev    || Automate README: optionally import tt data || if present in /tmp, then move out ||-
 | TODO        || dev    || Move stuff into variables    ||    duplication, hard-coding ||-
+
+| TODO        || dev    || Change Apache conf files to fragments, use puppetlabs-apache vhost so we get proper sites-enabled symlink support ||    - ||-
+| TODO        || dev    ||  ||    - ||-
+
+
+-- maybe later
+| TODO        || dev    || Add future-proof instruction to get puppet to check itself ||    - ||-
+| TODO        || dev    || Review whether qunit blocks needed in Apache.conf ||    - ||-
+-- later
+| TODO        || dev    || Add error message upon aborting setup-via-api.sh ||    - ||-
+| TODO        || dev    || Investigate what apparently unused app_hosts variable is for ||    - ||-
+| TODO        || dev    || Disable Apache whilst import is running ||    - ||-
+| TODO        || dev    || Vagrant shared folders don't automount so tied to vagrant up ||    - ||-
+| TODO        || dev    || Review overlap between bin/apply.sh and provisioning/common.sh ||    - ||-
+| TODO        || dev    || Review multiple references to git repo URLs as defaults ||    - ||-
+
 |}
+
+== Feedback for fronteerio ==
+* node app.js is silent on error (could simply add an else "something went wrong" block after "Happy Hopping" block)
+* can't change password
+* should node ..import.. really still listen on ports??
