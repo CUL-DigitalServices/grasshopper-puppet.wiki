@@ -54,13 +54,13 @@
 '''(partly notes-to-self for ucamrc)'''
 {|
 ! Status      !! PR     !! Description                  !! Notes               !! |-
-| To be tested|| dev    || Change "test" user to "student" ||    - ||-
-| TODO        || dev    || Explain editing common.json in README, esp hostname and tag ||    - ||-
+| Implemented || dev    || Change "test" user to "student" ||    - ||-
+| Implemented || dev    || Explain editing common.json in README, esp hostname and tag ||    - ||-
 | TODO        || dev    || Change Apache conf files to fragments, use puppetlabs-apache vhost so we get proper sites-enabled symlink support ||    - ||-
-| TODO        || dev    || Automate README: optionally install Basic Auth support  || but leave htpasswd manual (and prompted password!) ||-
-| TODO        || dev    || Automate README: optionally run setup-via-api.sh || configure in env, touch done file ||-
-| TODO        || dev    || Automate README: optionally import tt data || if present in /tmp, then move out ||-
-| TODO        || dev    || Move stuff into variables    ||    duplication, hard-coding ||-
+| In Progress || dev    || Automate README: optionally install Basic Auth support  || but leave htpasswd manual (and prompted password!) ||-
+| In Progress || dev    || Automate README: optionally run setup-via-api.sh || configure in env, touch done file ||-
+| In Progress || dev    || Automate README: optionally import tt data || if present in /tmp, then move out ||-
+| TODO        || dev    || Move stuff into variables    || duplication, hard-coding ; esp apache confs ||-
 | TODO        || dev    || General clean-up ready for PR    ||   - ||-
 | if time allows|| dev    || Add future-proof instruction to get puppet to check itself ||    - ||-
 | if time allows|| dev    || Investigate the warnings on puppet run (see README) ||    - ||-
