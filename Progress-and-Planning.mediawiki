@@ -6,7 +6,7 @@
 ** '''GOAL''': Able to spin up a usable dev server on EC2 using puppet
 ** https://github.com/ucamrc/grasshopper-puppet/tree/minimum-working
 ** end of Tue 3rd Feb: submit PR for review
-** 3.30pm Wed 4th Feb: PR ready to merge ('''nb''' ucamrc must leave promptly by 3.45pm that day)
+** '''3.30pm''' Wed 4th Feb: PR ready to merge ('''nb''' ucamrc must '''leave promptly''' by 3.45pm that day)
 * ''next...?''
 
 === Please re-order rows to prioritise: ===
