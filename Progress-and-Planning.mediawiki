@@ -10,8 +10,8 @@
 | To be tested|| dev    || Can test Tenant Admin UI   ||       -     ||-
 | Implemented || dev    || Can test Global Admin UI   ||       -     ||-
 | Implemented || dev    || Can use Global Admin Swagger   ||       -     ||-
-| In Progress || dev    || Fully Puppetize final README steps  || eg create tenant, import data ||-
-| TODO        || dev    || Clean-up implementation    ||    detail in separate table below     ||-
+| In Progress || dev    || Fully Puppetize final README steps  || eg create tenant, <br/> import data ||-
+| TODO        || dev    || Clean-up implementation    ||    detail in separate <br/> table below     ||-
 | ---         || ---    || ---             ||    ---     ||-
 | ---         || ---    || '''TO BE SCHEDULED''' ||    ---     ||-
 | -           || -      || Support Nightly Builds ||    -     ||-
