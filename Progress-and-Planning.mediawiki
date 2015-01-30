@@ -10,11 +10,26 @@
 | To be tested|| dev    || Can test Tenant Admin UI   ||       -     ||-
 | Implemented || dev    || Can test Global Admin UI   ||       -     ||-
 | Implemented || dev    || Can use Global Admin Swagger   ||       -     ||-
-| In Progress || dev    || Clean-up implementation    ||    detail in separate table below     ||-
+| In Progress || dev    || Fully Puppetize final README steps  || eg create tenant, import data ||-
+| TODO        || dev    || Clean-up implementation    ||    detail in separate table below     ||-
 | ---         || ---    || ---             ||    ---     ||-
 | ---         || ---    || '''TO BE SCHEDULED''' ||    ---     ||-
 | -           || -      || Support Nightly Builds ||    -     ||-
-| -           || -      || Support HTTPS (self-signed) ||    -     ||-
-| -           || -      || Support Multiple App servers ||    '''BIG TASK'''     ||-
+| -           || -      || Support TestShib ||    -     ||-
+| -           || -      || Stop puppet agent from running ||    -     ||-
+| -           || -      || Support HTTPS (self-signed cert) ||    -     ||-
+| -           || -      || Support real Raven/Shib ||    -     ||-
+| -           || -      || Investigate moving to Ubuntu Precise to match Travis ||    -     ||-
+| -           || -      || Release via S3 bucket ||    -     ||-
+| -           || -      || Support HTTPS (real cert) ||    -     ||-
+| -           || -      || Review and tighten security ||    -     ||-
+| -           || -      || Support Multiple App servers / Load Balancing ||    '''BIG TASK'''     ||-
 | -           || -      || BUG: Vagrant on Windows 7 doesn't support symbolic links on shared folder so npm install fails ||    can be worked around     ||-
+|}
+
+=== Misc Detail for current work package ===
+
+{|
+! Status      !! PR     !! Description                  !! Notes               !! |-
+| TODO        || dev    || Move stuff into variables    ||    duplication, hard-coding ||-
 |}
