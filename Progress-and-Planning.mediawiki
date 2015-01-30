@@ -45,17 +45,18 @@
 '''(partly notes-to-self for ucamrc)'''
 {|
 ! Status      !! PR     !! Description                  !! Notes               !! |-
+| TODO        || dev    || Change Apache conf files to fragments, use puppetlabs-apache vhost so we get proper sites-enabled symlink support ||    - ||-
 | TODO        || dev    || Investigate parameterising hostname config to save editing common.json ||    - ||-
 | TODO        || dev    || Automate README: optionally install Basic Auth support  || but leave htpasswd manual (and prompted password!) ||-
 | TODO        || dev    || Automate README: optionally run setup-via-api.sh || configure in env, touch done file ||-
 | TODO        || dev    || Automate README: optionally import tt data || if present in /tmp, then move out ||-
 | TODO        || dev    || Move stuff into variables    ||    duplication, hard-coding ||-
-| TODO        || dev    || Change Apache conf files to fragments, use puppetlabs-apache vhost so we get proper sites-enabled symlink support ||    - ||-
 | if time allows|| dev    || Add future-proof instruction to get puppet to check itself ||    - ||-
+| if time allows|| dev    || Investigate the warnings on puppet run (see README) ||    - ||-
 |}
 
 == Minor Stuff for later ==
-
+'''(mostly notes-to-self for ucamrc)'''
 {|
 ! Status      !! PR     !! Description                  !! Notes               !! |-
 | TODO        || - || Review whether qunit blocks needed in Apache.conf (at least make them optional) ||    - ||-
