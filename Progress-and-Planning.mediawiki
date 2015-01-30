@@ -1,5 +1,10 @@
 {|
-! a !! b |-
-| a || b |-
-| a || b |-
+! Status      !! PR     !! Description                  !! Notes               !! Approx Size !! |-
+| Implemented || dev    || Can access Tenant Host via EC2-hostname ||    -      ||  - ||-
+| Implemented || dev    || Can access Admin Host using client /etc/hosts ||     -     || - ||-
+| Implemented || dev    || Can test Tenant Student UI   ||       -     || - ||-
+| To be tested|| dev    || Can test Tenant Admin UI   ||       -     || - ||-
+| Implemented || dev    || Can test Global Admin UI   ||       -     || - ||-
+| Implemented || dev    || Can use Global Admin Swagger   ||       -     || - ||-
+
 |}
