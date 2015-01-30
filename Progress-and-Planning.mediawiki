@@ -1,20 +1,20 @@
 == Please note, this page is not finished ==
 
 {|
-! Status      !! PR     !! Description                  !! Notes               !! Approx Size !! |-
-| Implemented || dev    || Can access one Tenant Host on HTTP via EC2-hostname ||    -      ||  - ||-
-| Implemented || dev    || Can access Admin Host on HTTP using client /etc/hosts ||     -     || - ||-
-| Implemented || dev    || Can access extra Tenant Hosts on HTTP using client /etc/hosts ||     -     || - ||-
-| Implemented || dev    || Simple auth-protect to hide dev server from general public (hides buggy code, experimental/silly content etc) || [https://en.wikipedia.org/wiki/Basic_access_authentication HTTP Basic Auth] with single user/pass, not integrated with app, shouldn't interfere with Shib in future || - ||-
-| Implemented || dev    || Can test Tenant Student UI   ||       -     || - ||-
-| To be tested|| dev    || Can test Tenant Admin UI   ||       -     || - ||-
-| Implemented || dev    || Can test Global Admin UI   ||       -     || - ||-
-| Implemented || dev    || Can use Global Admin Swagger   ||       -     || - ||-
-| In Progress || dev    || Clean-up implementation    ||    detail in separate table below     || - ||-
-| ---         || ---    || ---             ||    ---     || --- ||-
-| ---         || ---    || '''TO BE SCHEDULED''' ||    ---     || --- ||-
-| -           || -      || Support Nightly Builds ||    -     || - ||-
-| -           || -      || Support HTTPS (self-signed) ||    -     || - ||-
-| -           || -      || Support Multiple App servers ||    -     || large ||-
-| -           || -      || BUG: Vagrant on Windows 7 doesn't support symbolic links on shared folder so npm install fails ||    can be worked around     || - ||-
+! Status      !! PR     !! Description                  !! Notes               !! |-
+| Implemented || dev    || Can access one Tenant Host on HTTP via EC2-hostname ||    -      ||-
+| Implemented || dev    || Can access Admin Host on HTTP using client /etc/hosts ||     -     ||-
+| Implemented || dev    || Can access extra Tenant Hosts on HTTP using client /etc/hosts ||     -     ||-
+| Implemented || dev    || Simple auth-protect to hide dev server from general public (hides buggy code, experimental/silly content etc) || [https://en.wikipedia.org/wiki/Basic_access_authentication HTTP Basic Auth] with single user/pass, not integrated with app, shouldn't interfere with Shib in future ||-
+| Implemented || dev    || Can test Tenant Student UI   ||       -     ||-
+| To be tested|| dev    || Can test Tenant Admin UI   ||       -     ||-
+| Implemented || dev    || Can test Global Admin UI   ||       -     ||-
+| Implemented || dev    || Can use Global Admin Swagger   ||       -     ||-
+| In Progress || dev    || Clean-up implementation    ||    detail in separate table below     ||-
+| ---         || ---    || ---             ||    ---     ||-
+| ---         || ---    || '''TO BE SCHEDULED''' ||    ---     ||-
+| -           || -      || Support Nightly Builds ||    -     ||-
+| -           || -      || Support HTTPS (self-signed) ||    -     ||-
+| -           || -      || Support Multiple App servers ||    '''BIG TASK'''     ||-
+| -           || -      || BUG: Vagrant on Windows 7 doesn't support symbolic links on shared folder so npm install fails ||    can be worked around     ||-
 |}
