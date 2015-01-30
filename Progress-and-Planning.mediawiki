@@ -21,8 +21,8 @@
 | To be tested|| dev    || Can test Tenant Admin UI   ||       -     ||-
 | Implemented || dev    || Can test Global Admin UI   ||       -     ||-
 | Implemented || dev    || Can use Global Admin Swagger   ||       -     ||-
-| In Progress || dev    || Fully Puppetize final README steps  || eg create tenant, <br/> import data ||-
-| TODO        || dev    || Clean-up implementation    ||    detail in separate <br/> table below     ||-
+| In Progress || dev    || Fully Puppetize final README steps  || see separate <br/> table below      ||-
+| TODO        || dev    || Clean-up implementation    ||    see separate <br/> table below     ||-
 | ---         || ---    || ---             ||    ---     ||-
 | ---         || ---    || '''TO BE SCHEDULED''' ||    ---     ||-
 | -           || -      || Allow environment name (dev/qa etc) to be passed in to provisioning/grasshopper/init.sh || ''trivial''     ||-
@@ -49,6 +49,7 @@
 | TODO        || dev    || Automate README: optionally run setup-via-api.sh || configure in env, touch done file ||-
 | TODO        || dev    || Automate README: optionally import tt data || if present in /tmp, then move out ||-
 | TODO        || dev    || Move stuff into variables    ||    duplication, hard-coding ||-
+| TODO        || dev    || General clean-up ready for PR    ||   - ||-
 | if time allows|| dev    || Add future-proof instruction to get puppet to check itself ||    - ||-
 | if time allows|| dev    || Investigate the warnings on puppet run (see README) ||    - ||-
 |}
