@@ -8,9 +8,9 @@ Please note, this page is not finished...
 | To be tested|| dev    || Can test Tenant Admin UI   ||       -     || - ||-
 | Implemented || dev    || Can test Global Admin UI   ||       -     || - ||-
 | Implemented || dev    || Can use Global Admin Swagger   ||       -     || - ||-
-| In Progress || dev    || Clean-up implementation    ||    detail below     || - ||-
+| In Progress || dev    || Clean-up implementation    ||    detail in separate table below     || - ||-
 | ---         || ---    || TO BE SCHEDULED             ||    -     || - ||-
 | -           || -      || Support Nightly Builds ||    -     || - ||-
 | -           || -      || Support HTTPS (self-signed) ||    -     || - ||-
-| -           || -      || Support Multiple App servers ||    -     || - ||-
+| -           || -      || Support Multiple App servers ||    -     || large ||-
 |}
