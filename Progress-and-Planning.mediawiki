@@ -9,7 +9,7 @@
 ** 3.30pm Wed 4th Feb: PR ready to merge ('''nb''' ucamrc must leave promptly by 3.45pm that day)
 * ''next...?''
 
-=== Please re-order rows to prioritise ===
+=== Please re-order rows to prioritise: ===
 
 {|
 ! Status      !! PR     !! Description                  !! Notes               !! |-
