@@ -1,10 +1,16 @@
+Please note, this page is not finished...
+
 {|
 ! Status      !! PR     !! Description                  !! Notes               !! Approx Size !! |-
-| Implemented || dev    || Can access Tenant Host via EC2-hostname ||    -      ||  - ||-
-| Implemented || dev    || Can access Admin Host using client /etc/hosts ||     -     || - ||-
+| Implemented || dev    || Can access Tenant Host on HTTP via EC2-hostname ||    -      ||  - ||-
+| Implemented || dev    || Can access Admin Host on HTTP using client /etc/hosts ||     -     || - ||-
 | Implemented || dev    || Can test Tenant Student UI   ||       -     || - ||-
 | To be tested|| dev    || Can test Tenant Admin UI   ||       -     || - ||-
 | Implemented || dev    || Can test Global Admin UI   ||       -     || - ||-
 | Implemented || dev    || Can use Global Admin Swagger   ||       -     || - ||-
-
+| In Progress || dev    || Clean-up implementation    ||    detail below     || - ||-
+| ---         || ---    || TO BE SCHEDULED             ||    -     || - ||-
+| -           || -      || Support Nightly Builds ||    -     || - ||-
+| -           || -      || Support HTTPS (self-signed) ||    -     || - ||-
+| -           || -      || Support Multiple App servers ||    -     || - ||-
 |}
