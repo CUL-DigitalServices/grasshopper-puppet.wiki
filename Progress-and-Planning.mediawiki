@@ -1,4 +1,4 @@
-Please note, this page is not finished...
+== Please note, this page is not finished ==
 
 {|
 ! Status      !! PR     !! Description                  !! Notes               !! Approx Size !! |-
@@ -12,8 +12,9 @@ Please note, this page is not finished...
 | Implemented || dev    || Can use Global Admin Swagger   ||       -     || - ||-
 | In Progress || dev    || Clean-up implementation    ||    detail in separate table below     || - ||-
 | ---         || ---    || ---             ||    ---     || --- ||-
-| ---         || ---    || .......... '''TO BE SCHEDULED''' ..........              ||    ---     || --- ||-
+| ---         || ---    || '''TO BE SCHEDULED''' ||    ---     || --- ||-
 | -           || -      || Support Nightly Builds ||    -     || - ||-
 | -           || -      || Support HTTPS (self-signed) ||    -     || - ||-
 | -           || -      || Support Multiple App servers ||    -     || large ||-
+| -           || -      || BUG: Vagrant on Windows 7 doesn't support symbolic links on shared folder so npm install fails ||    can be worked around     || - ||-
 |}
