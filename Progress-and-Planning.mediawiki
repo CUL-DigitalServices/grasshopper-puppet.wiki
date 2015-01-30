@@ -2,8 +2,8 @@
 
 {|
 ! Status      !! PR     !! Description                  !! Notes               !! |-
-| Implemented || dev    || Can access one Tenant Host on HTTP via EC2-hostname ||    -      ||-
-| Implemented || dev    || Can access Admin Host on HTTP using client /etc/hosts ||     -     ||-
+| Implemented || dev    || Can access one Tenant Host on HTTP via EC2-hostname || ec2-nn-nn-nn-nn.eu-west-1. compute.amazonaws.com         ||-
+| Implemented || dev    || Can access Admin Host on HTTP using client /etc/hosts || admin.ec2-nn-nn-nn-nn.eu-west-1. compute.amazonaws.com ||-
 | Implemented || dev    || Can access extra Tenant Hosts on HTTP using client /etc/hosts ||     -     ||-
 | Implemented || dev    || Simple auth-protect to hide dev server from general public (hides buggy code, experimental/silly content etc) || [https://en.wikipedia.org/wiki/Basic_access_authentication HTTP Basic Auth] with single user/pass, not integrated with app, shouldn't interfere with Shib in future ||-
 | Implemented || dev    || Can test Tenant Student UI   ||       -     ||-
