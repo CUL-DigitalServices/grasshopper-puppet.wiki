@@ -11,7 +11,9 @@
 ** this will be auth-protected
 * PR: '''qa'''
 ** '''GOAL''': Publicly accessible (not auth-protected), Tagged
+** (Clarified with Product Owner: HTTP is fine, Ensure provisioned with admin and student users; both will already be done by dev release)
 * Provision: '''Publicly accessible QA server''
+** '''Friday 6th February''
 ** ucamrc would '''strongly recommend''' that there is something to indicate that '''"this is not production"''' somewhere in the page header - e.g. [https://github.com/CUL-DigitalServices/grasshopper-ui/issues/119 UI#119 Display the application name in the title]
 * PR: ''next...?''
 
