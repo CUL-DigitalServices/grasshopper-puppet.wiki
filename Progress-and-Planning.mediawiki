@@ -9,6 +9,8 @@
 ** '''3.30pm''' Wed 4th Feb: PR ready to merge ('''nb''' ucamrc must '''leave promptly''' by 3.45pm that day)
 * Provision: '''dev'''
 ** this will be auth-protected
+* PR: '''qa'''
+** '''GOAL''': Publicly accessible (not auth-protected), Tagged
 * Provision: '''Publicly accessible QA server''
 ** ucamrc would '''strongly recommend''' that there is something to indicate that '''"this is not production"''' somewhere in the page header - e.g. [https://github.com/CUL-DigitalServices/grasshopper-ui/issues/119 UI#119 Display the application name in the title]
 * PR: ''next...?''
@@ -28,8 +30,11 @@
 | '''In Progress''' || dev    || Fully Puppetize post-install README steps  || see separate <br/> table below      ||-
 | TODO        || dev    || Clean-up implementation ready for code review    ||    see separate <br/> table below     ||-
 | ---         || ---    || ---             ||    ---     ||-
-| ---         || ---    || '''TO BE SCHEDULED''' ||    ---     ||-
+| ---         || ---    || '''qa''' ||    ---     ||-
 | -           || -      || Allow environment name (dev/qa etc) to be passed in to provisioning/grasshopper/init.sh || ''trivial''     ||-
+| -           || -      || Create qa environment || tagged, no auth-protect  ||-
+| ---         || ---    || ---             ||    ---     ||-
+| ---         || ---    || '''TO BE SCHEDULED''' ||    ---     ||-
 | -           || -      || Support Nightly Builds ||    -     ||-
 | -           || -      || Support TestShib ||    -     ||-
 | -           || -      || Stop puppet agent from running ||    -     ||-
