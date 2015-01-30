@@ -14,7 +14,7 @@
 | TODO        || dev    || Clean-up implementation    ||    detail in separate <br/> table below     ||-
 | ---         || ---    || ---             ||    ---     ||-
 | ---         || ---    || '''TO BE SCHEDULED''' ||    ---     ||-
-| -           || -      || Allow environment to be passed in to provisioning/grasshopper/init.sh || ''trivial''     ||-
+| -           || -      || Allow environment name (dev/qa etc) to be passed in to provisioning/grasshopper/init.sh || ''trivial''     ||-
 | -           || -      || Support Nightly Builds ||    -     ||-
 | -           || -      || Support TestShib ||    -     ||-
 | -           || -      || Stop puppet agent from running ||    -     ||-
@@ -29,9 +29,12 @@
 |}
 
 === Misc Detail for current work package ===
-
+==== (partly notes-to-self for ucamrc) ====
 {|
 ! Status      !! PR     !! Description                  !! Notes               !! |-
-| TODO        || dev    || Investigate parameterising hostname config  to save editing common.json ||    - ||-
+| TODO        || dev    || Investigate parameterising hostname config to save editing common.json ||    - ||-
+| TODO        || dev    || Automate README: optionally install Basic Auth support  || but leave htpasswd manual (and prompted password!) ||-
+| TODO        || dev    || Automate README: optionally run setup-via-api.sh || configure in env, touch done file ||-
+| TODO        || dev    || Automate README: optionally import tt data || if present in /tmp, then move out ||-
 | TODO        || dev    || Move stuff into variables    ||    duplication, hard-coding ||-
 |}
