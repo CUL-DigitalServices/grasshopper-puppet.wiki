@@ -1,5 +1,16 @@
 == Please note, this page is not finished ==
 
+== Main Work List ==
+
+==== "Mini-Releases" (will become Pull Requests) ====
+
+* '''dev'''
+** https://github.com/ucamrc/grasshopper-puppet/tree/minimum-working
+** end of Tue 3rd Feb: submit PR for review
+** 3.30pm Wed 4th Feb: PR ready to merge ('''nb''' ucamrc must leave promptly by 3.45pm that day)
+
+=== Please re-order rows to prioritise ===
+
 {|
 ! Status      !! PR     !! Description                  !! Notes               !! |-
 | Implemented || dev    || Can access one Tenant Host on HTTP via EC2-hostname || ec2-nn-nn-nn-nn. eu-west-1.compute. amazonaws.com         ||-
