@@ -29,7 +29,7 @@
 | Implemented  || dev    || Can test Tenant Admin UI   || - ||-
 | Implemented  || dev    || Can test Global Admin UI   ||       -     ||-
 | Implemented || dev    || Can use Global Admin Swagger   ||       -     ||-
-| '''In Progress''' || dev    || Fully Puppetize post-install README steps  || see separate <br/> table below      ||-
+| Implemented  || dev    || Fully Puppetize post-install README steps  || see separate <br/> table below      ||-
 | TODO        || dev    || Clean-up implementation ready for code review    ||    see separate <br/> table below     ||-
 | TODO         || dev    || Check browser(?) bugs (seen in ucamrc Firefox)            || Refresh sometimes needed:<br/> Reference _ undefined?<br/>Also use.typekit.com 403?     ||-
 | ---         || ---    || ---             ||    ---     ||-
