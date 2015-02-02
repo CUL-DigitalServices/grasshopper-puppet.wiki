@@ -26,8 +26,8 @@
 | Implemented || dev    || Can access extra Tenant Hosts on HTTP using client /etc/hosts ||     -     ||-
 | Implemented || dev    || Simple auth-protect to hide dev server from general public (hides buggy code, experimental/silly content etc) || [https://en.wikipedia.org/wiki/Basic_access_authentication HTTP Basic Auth] with <br/> single user/pass, not <br/> integrated with app, <br/> shouldn't interfere with <br/> Shib in future ||-
 | Implemented || dev    || Can test Tenant Student UI   ||       -     ||-
-| Tested on Vagrant || dev    || Can test Tenant Admin UI   || - ||-
-| Pending Apache config || dev    || Can test Global Admin UI   ||       -     ||-
+| Implemented  || dev    || Can test Tenant Admin UI   || - ||-
+| Implemented  || dev    || Can test Global Admin UI   ||       -     ||-
 | Implemented || dev    || Can use Global Admin Swagger   ||       -     ||-
 | '''In Progress''' || dev    || Fully Puppetize post-install README steps  || see separate <br/> table below      ||-
 | TODO        || dev    || Clean-up implementation ready for code review    ||    see separate <br/> table below     ||-
