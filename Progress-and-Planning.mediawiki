@@ -56,10 +56,10 @@
 ! Status      !! PR     !! Description                  !! Notes               !! |-
 | Implemented || dev    || Change "test" user to "student" ||    - ||-
 | Implemented || dev    || Explain editing common.json in README, esp hostname and tag ||    - ||-
-| TODO        || dev    || Change Apache conf files to fragments, use puppetlabs-apache vhost so we get proper sites-enabled symlink support ||    - ||-
-| In Progress || dev    || Automate README: optionally install Basic Auth support  || but leave htpasswd manual (and prompted password!) ||-
-| In Progress || dev    || Automate README: optionally run setup-via-api.sh || configure in env, touch done file ||-
-| In Progress || dev    || Automate README: optionally import tt data || if present in /tmp, then move out ||-
+| TODO        || dev    || Change Apache conf files to fragments, use puppetlabs-apache vhost so we get proper sites-enabled symlink support || Check that this causes apache to auto restart upon vhost erb change, e.g. indirectly via the basic auth flag below ||-
+| Implemented || dev    || Automate README: optionally install Basic Auth support  || but leave htpasswd manual (and prompted password!)<br/> via environments...common.json option ||-
+| Partially<br/>Implemented:<br/>TODO<br/>Flag to disable || dev    || Automate README: optionally run setup-via-api.sh || configure in env, touch done file ||-
+| Implemented || dev    || Automate README: optionally import tt data || if present in /tmp, then move out ||-
 | TODO        || dev    || Move stuff into variables    || duplication, hard-coding ; esp apache confs ||-
 | TODO        || dev    || General clean-up ready for PR    ||   - ||-
 | if time allows|| dev    || Add future-proof instruction to get puppet to check itself ||    - ||-
