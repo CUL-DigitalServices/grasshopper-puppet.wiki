@@ -58,7 +58,7 @@
 | Implemented || dev    || Explain editing common.json in README, esp hostname and tag ||    - ||-
 | TODO        || dev    || Change Apache conf files to fragments, use puppetlabs-apache vhost so we get proper sites-enabled symlink support || Check that this causes apache to auto restart upon vhost erb change, e.g. indirectly via the basic auth flag below ||-
 | Implemented || dev    || Automate README: optionally install Basic Auth support  || but leave htpasswd manual (and prompted password!)<br/> via environments...common.json option ||-
-| Implemented:<br/>TODO Test <br/>$ensure_tenant_admin_created <br/>= false|| dev    || Automate README: optionally run setup-via-api.sh || configure in env, touch done file ||-
+| Implemented:<br/>TODO Test <br/>$ensure_ tenant_ admin_created <br/>= false|| dev    || Automate README: optionally run setup-via-api.sh || configure in env, touch done file ||-
 | Implemented || dev    || Automate README: optionally import tt data || if present in /tmp, then move out ||-
 | TODO        || dev    || Move stuff into variables    || duplication, hard-coding ; esp apache confs ||-
 | TODO        || dev    || General clean-up ready for PR    ||   - ||-
