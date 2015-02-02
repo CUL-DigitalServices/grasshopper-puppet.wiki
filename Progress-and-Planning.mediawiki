@@ -31,7 +31,7 @@
 | Implemented || dev    || Can use Global Admin Swagger   ||       -     ||-
 | Implemented  || dev    || Fully Puppetize post-install README steps  || see separate <br/> table below      ||-
 | TODO        || dev    || Clean-up implementation ready for code review    ||    see separate <br/> table below     ||-
-| TODO         || dev    || Check browser(?) bugs (seen in ucamrc Firefox)            || Refresh sometimes needed:<br/> Reference _ undefined?<br/>Also use.typekit.com 403?     ||-
+| TODO         || dev    || Check browser(?) bugs (seen in ucamrc Firefox)            || Refresh sometimes needed:<br/> ReferenceError: _ is not defined<br/>Error: Load timeout for modules: gh.api!_unnormalized2,gh.api!<br/>http://requirejs.org/docs/errors.html#timeout<br/>Also use.typekit.com 403?     ||-
 | ---         || ---    || ---             ||    ---     ||-
 | ---         || ---    || '''qa''' ||    ---     ||-
 | -           || -      || Allow environment name (dev/qa etc) to be passed in to provisioning/grasshopper/init.sh || ''trivial''     ||-
