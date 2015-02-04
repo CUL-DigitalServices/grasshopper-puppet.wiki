@@ -40,6 +40,7 @@
 | -           || qa      || Change app displayName to "My Timetable - Beta" || parameterise in env? ||-
 | -           || qa      || Allow robots to access ical if GCal won't fetch it || Try to stop other data leaking ||-
 | -           || qa      || Create qa environment || tagged, no auth-protect, (displayName)  ||-
+| -           || qa      || (EC2: keys into AMI, static IP) || - ||-
 | -           || qa      || - || - ||-
 | ---         || ---    || ---             ||    ---     ||-
 | ---         || ---    || '''TO BE SCHEDULED''' ||    ---     ||-
