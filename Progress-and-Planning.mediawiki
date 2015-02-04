@@ -36,10 +36,10 @@
 | ---         || ---    || '''qa''' ||    ---     ||-
 | -           || qa      || Applicable feedback from PR#3 || - ||-
 | -           || qa      || Allow environment name (dev/qa etc) to be passed in to provisioning/grasshopper/init.sh || ''trivial''     ||-
-| -           || qa      || Change app displayName to "My Timetable - Beta" || - ||-
+| -           || qa      || Change app displayName to "My Timetable - Beta" || parameterise in env? ||-
 | -           || qa      || Allow robots to access ical if GCal won't fetch it || Try to stop other data leaking ||-
+| -           || qa      || Create qa environment || tagged, no auth-protect, (displayName)  ||-
 | -           || qa      || - || - ||-
-| -           || -      || Create qa environment || tagged, no auth-protect  ||-
 | ---         || ---    || ---             ||    ---     ||-
 | ---         || ---    || '''TO BE SCHEDULED''' ||    ---     ||-
 | -           || -      || Investigate using a beta subdomain of timetable.cam.ac.uk || esp for typekit<br/>unless Dev implement self-hosting the fonts temporarily ||-
