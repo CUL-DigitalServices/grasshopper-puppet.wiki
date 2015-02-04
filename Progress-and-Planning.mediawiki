@@ -32,6 +32,7 @@
 | Implemented  || dev    || Fully Puppetize post-install README steps  || see separate <br/> table below      ||-
 | Implemented  || dev    || Clean-up implementation ready for code review    ||    see separate <br/> table below     ||-
 | Gone away?|| dev    || Check browser(?) bugs (seen in ucamrc Firefox but not on laptop?)            || Refresh sometimes needed:<br/> ReferenceError: _ is not defined<br/>gh.api.user.js:26<br/>Error: Load timeout for modules: gh.api!_unnormalized2,gh.api!<br/>http://requirejs.org/docs/errors.html#timeout<br/>Also use.typekit.com 403?     ||-
+| Implemented || dev     || robots.txt to disallow all || - ||-
 | ---         || ---    || ---             ||    ---     ||-
 | ---         || ---    || '''qa''' ||    ---     ||-
 | -           || qa      || Applicable feedback from PR#3 || - ||-
