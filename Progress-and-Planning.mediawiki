@@ -47,7 +47,7 @@
 | -           || -      || Investigate using a beta subdomain of timetable.cam.ac.uk || esp for typekit<br/>unless Dev implement self-hosting the fonts temporarily ||-
 | -           || -      || Support Nightly Builds ||    -     ||-
 | -           || -      || Support TestShib ||    -     ||-
-| -           || -      || Stop puppet agent from running ||    -     ||-
+| -           || -      || Stop puppet agent from running || does it only affect vagrant??  ||-
 | -           || -      || Support HTTPS (self-signed cert) ||    -     ||-
 | -           || -      || Support real Raven/Shib ||    -     ||-
 | -           || -      || Investigate moving to Ubuntu Precise to match Travis ||    -     ||-
