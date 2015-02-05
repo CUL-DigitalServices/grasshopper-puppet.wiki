@@ -51,7 +51,7 @@
 | -           || -      || Support HTTPS (self-signed cert) ||    -     ||-
 | -           || -      || Support real Raven/Shib ||    -     ||-
 | -           || -      || Investigate moving to Ubuntu Precise to match Travis ||    -     ||-
-| -           || -      || Release via S3 bucket ||    -     ||-
+| -           || -      || Release via Travis/S3 bucket || This should also<br/>make use of the<br/>optimized build<br/>via grunt?     ||-
 | -           || -      || Support HTTPS (real cert) ||    -     ||-
 | -           || -      || Review and tighten security ||    -     ||-
 | -           || -      || Support Multiple App servers / Load Balancing ||    '''BIG TASK'''     ||-
