@@ -36,7 +36,7 @@
 | ---         || ---    || ---             ||    ---     ||-
 | ---         || ---    || '''qa''' ||    ---     ||-
 | Implemented || qa      || Applicable feedback from PR#3 || - ||-
-| To be tested || qa      || Allow environment name (dev/qa etc) to be passed in to provisioning/grasshopper/init.sh || ''trivial''     ||-
+| Implemented || qa      || Allow environment name (dev/qa etc) to be passed in to provisioning/grasshopper/init.sh || ''trivial''     ||-
 | Implemented  || qa      || Change app displayName to "My Timetable - Beta" || parameterise in env? ||-
 | Implemented  || qa      || Create qa environment || tagged, no auth-protect, (displayName)  ||-
 | -           || qa      || (EC2: keys into AMI, static IP) || - ||-
