@@ -43,7 +43,7 @@
 | -           || qa      || - || - ||-
 | ---         || ---    || ---             ||    ---     ||-
 | ---         || ---    || '''TO BE SCHEDULED''' ||    ---     ||-
-| -           || -      || Allow robots to access ical if GCal won't fetch it - initial experiment on ec2 seems to show it will fetch it on 54-170-128-2? perhaps a previous fetch to robots when someone else owned it?? || Try to stop other data leaking ||-
+| -           || -      || Allow robots to access ical if GCal won't fetch it - initial experiment on ec2 seems to show it will fetch it on 54-170-128-2 and 54-73-12-103? perhaps a previous fetch to robots when someone else owned it?? || Try to stop other data leaking ||-
 | -           || -      || Investigate using a beta subdomain of timetable.cam.ac.uk || esp for typekit<br/>unless Dev implement self-hosting the fonts temporarily ||-
 | -           || -      || Support Nightly Builds ||    -     ||-
 | -           || -      || Support TestShib ||    -     ||-
