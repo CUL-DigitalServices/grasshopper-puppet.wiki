@@ -21,26 +21,8 @@
 
 {|
 ! Status      !! PR     !! Description                  !! Notes               !! |-
-| Implemented || dev    || Can access one Tenant Host on HTTP via EC2-hostname || ec2-nn-nn-nn-nn. eu-west-1.compute. amazonaws.com         ||-
-| Implemented || dev    || Can access Admin Host on HTTP using client /etc/hosts || admin.ec2-nn-nn-nn-nn. eu-west-1.compute. amazonaws.com ||-
-| Implemented || dev    || Can access extra Tenant Hosts on HTTP using client /etc/hosts ||     -     ||-
-| Implemented || dev    || Simple auth-protect to hide dev server from general public (hides buggy code, experimental/silly content etc) || [https://en.wikipedia.org/wiki/Basic_access_authentication HTTP Basic Auth] with <br/> single user/pass, not <br/> integrated with app, <br/> shouldn't interfere with <br/> Shib in future ||-
-| Implemented || dev    || Can test Tenant Student UI   ||       -     ||-
-| Implemented  || dev    || Can test Tenant Admin UI   || - ||-
-| Implemented  || dev    || Can test Global Admin UI   ||       -     ||-
-| Implemented || dev    || Can use Global Admin Swagger   ||       -     ||-
-| Implemented  || dev    || Fully Puppetize post-install README steps  || see separate <br/> table below      ||-
-| Implemented  || dev    || Clean-up implementation ready for code review    ||    see separate <br/> table below     ||-
 | Gone away?|| dev    || Check browser(?) bugs (seen in ucamrc Firefox but not on laptop?)            || Refresh sometimes needed:<br/> ReferenceError: _ is not defined<br/>gh.api.user.js:26<br/>Error: Load timeout for modules: gh.api!_unnormalized2,gh.api!<br/>http://requirejs.org/docs/errors.html#timeout<br/>Also use.typekit.com 403?     ||-
-| Implemented || dev     || robots.txt to disallow all || - ||-
-| ---         || ---    || ---             ||    ---     ||-
-| ---         || ---    || '''qa''' ||    ---     ||-
-| Implemented || qa      || Applicable feedback from PR#3 || - ||-
-| Implemented || qa      || Allow environment name (dev/qa etc) to be passed in to provisioning/grasshopper/init.sh || ''trivial''     ||-
-| Implemented  || qa      || Change app displayName to "My Timetable - Beta" || parameterise in env? ||-
-| Implemented  || qa      || Create qa environment || tagged, no auth-protect, (displayName)  ||-
-| -           || qa      || (EC2: keys into AMI, static IP) || - ||-
-| -           || qa      || - || - ||-
+| -           || next      || - || - ||-
 | ---         || ---    || ---             ||    ---     ||-
 | ---         || ---    || '''TO BE SCHEDULED''' ||    ---     ||-
 | -           || -      || Allow robots to access ical if GCal won't fetch it - initial experiment on ec2 seems to show it will fetch it on 54-170-128-2 and 54-73-12-103? perhaps a previous fetch to robots when someone else owned it?? || Try to stop other data leaking ||-
@@ -94,3 +76,28 @@
 * can't change password
 * should node ..import.. really still listen on ports??
 * query use of valid email address as username since institution uses crsid? and shib will probably generate lookup results that may not give an email at all or a consistent one?
+
+== Archive for quick reference ==
+
+{|
+! Status      !! PR     !! Description                  !! Notes               !! |-
+| ---         || ---    || '''dev''' ||    ---     ||-
+| Implemented || dev    || Can access one Tenant Host on HTTP via EC2-hostname || ec2-nn-nn-nn-nn. eu-west-1.compute. amazonaws.com         ||-
+| Implemented || dev    || Can access Admin Host on HTTP using client /etc/hosts || admin.ec2-nn-nn-nn-nn. eu-west-1.compute. amazonaws.com ||-
+| Implemented || dev    || Can access extra Tenant Hosts on HTTP using client /etc/hosts ||     -     ||-
+| Implemented || dev    || Simple auth-protect to hide dev server from general public (hides buggy code, experimental/silly content etc) || [https://en.wikipedia.org/wiki/Basic_access_authentication HTTP Basic Auth] with <br/> single user/pass, not <br/> integrated with app, <br/> shouldn't interfere with <br/> Shib in future ||-
+| Implemented || dev    || Can test Tenant Student UI   ||       -     ||-
+| Implemented  || dev    || Can test Tenant Admin UI   || - ||-
+| Implemented  || dev    || Can test Global Admin UI   ||       -     ||-
+| Implemented || dev    || Can use Global Admin Swagger   ||       -     ||-
+| Implemented  || dev    || Fully Puppetize post-install README steps  || see separate <br/> table below      ||-
+| Implemented  || dev    || Clean-up implementation ready for code review    ||    see separate <br/> table below     ||-
+| Implemented || dev     || robots.txt to disallow all || - ||-
+| ---         || ---    || ---             ||    ---     ||-
+| ---         || ---    || '''qa''' ||    ---     ||-
+| Implemented || qa      || Applicable feedback from PR#3 || - ||-
+| Implemented || qa      || Allow environment name (dev/qa etc) to be passed in to provisioning/grasshopper/init.sh || ''trivial''     ||-
+| Implemented  || qa      || Change app displayName to "My Timetable - Beta" || parameterise in env? ||-
+| Implemented  || qa      || Create qa environment || tagged, no auth-protect, (displayName)  ||-
+| Done           || qa      || (EC2: keys into AMI, static IP) || - ||-
+|}
