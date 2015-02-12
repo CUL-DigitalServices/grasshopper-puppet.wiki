@@ -60,7 +60,6 @@
 {|
 ! Status      !! PR     !! Description                  !! Notes               !! |-
 | TODO        || -    || Investigate the warnings on puppet run (see README) ||    - ||-
-| TODO        ||  -   || Is there any need to make grasshopper a service, not just an upstart script? || - ||-
 | TODO        || - || Review whether qunit blocks needed in Apache.conf (at least make them optional) ||    - ||-
 | TODO        ||  -   || Conditionally run final app_root_dir_chown || - ||-
 | TODO        || - || Add error message upon aborting setup-via-api.sh instead of silent abort ||    - ||-
