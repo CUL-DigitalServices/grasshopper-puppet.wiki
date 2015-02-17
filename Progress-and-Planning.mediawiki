@@ -17,11 +17,12 @@
 {|
 ! Status      !! PR     !! Description                  !! Notes               !! |-
 | Gone away?|| ?? || Check browser(?) bugs (seen in ucamrc Firefox but not on laptop?)            || Refresh sometimes needed:<br/> ReferenceError: _ is not defined<br/>gh.api.user.js:26<br/>Error: Load timeout for modules: gh.api!_unnormalized2,gh.api!<br/>http://requirejs.org/docs/errors.html#timeout ||-
+| -           ||    -   || tenantswagger  || - ||-
+| Implemented || tenantswagger || Enable swagger on tenant?      || Ask why it isn't already?   ||-
 | -           || next      || - || - ||-
-| Implemented || -      || Enable swagger on tenant?      || Ask why it isn't already?   ||-
+| In Progress || -      || Support TestShib ||    -     ||-
 | ---         || ---    || ---             ||    ---     ||-
 | ---         || ---    || '''TO BE SCHEDULED''' ||    ---     ||-
-| In Progress || -      || Support TestShib ||    -     ||-
 | -           || -      || Support real Raven/Shib ||    -     ||-
 | -           || -      || Allow robots to access ical if GCal won't fetch it - initial experiment on ec2 seems to show it will fetch it on 54-170-128-2 and 54-73-12-103? perhaps a previous fetch to robots when someone else owned it?? || Try to stop other data leaking ||-
 | -           || -      || Investigate using a beta subdomain of timetable.cam.ac.uk || esp for typekit<br/>unless Dev implement self-hosting the fonts temporarily.<br/>Also for shib? And later extra tenants eg API sandbox? ||-
