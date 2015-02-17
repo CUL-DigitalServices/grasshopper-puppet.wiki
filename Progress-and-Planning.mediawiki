@@ -21,7 +21,7 @@
 | Implemented || -      || Enable swagger on tenant?      || Ask why it isn't already?   ||-
 | ---         || ---    || ---             ||    ---     ||-
 | ---         || ---    || '''TO BE SCHEDULED''' ||    ---     ||-
-| -           || -      || Support TestShib ||    -     ||-
+| In Progress || -      || Support TestShib ||    -     ||-
 | -           || -      || Support real Raven/Shib ||    -     ||-
 | -           || -      || Allow robots to access ical if GCal won't fetch it - initial experiment on ec2 seems to show it will fetch it on 54-170-128-2 and 54-73-12-103? perhaps a previous fetch to robots when someone else owned it?? || Try to stop other data leaking ||-
 | -           || -      || Investigate using a beta subdomain of timetable.cam.ac.uk || esp for typekit<br/>unless Dev implement self-hosting the fonts temporarily.<br/>Also for shib? And later extra tenants eg API sandbox? ||-
