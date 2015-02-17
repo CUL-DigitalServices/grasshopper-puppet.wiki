@@ -2,17 +2,16 @@
 
 === "Mini-Releases" (each will be a Pull Request or a provisioning on EC2) ===
 
-* PR: '''dev'''
+* PR: '''dev''' - DONE
 ** '''GOAL''': Able to spin up a usable dev server on EC2 using puppet
-** https://github.com/ucamrc/grasshopper-puppet/tree/minimum-working
 ** end of Tue 3rd Feb: submit PR for review
 ** '''3.30pm''' Wed 4th Feb: PR ready to merge
 * Provision: '''dev'''
 ** this will be auth-protected
-* PR: '''qa'''
+* PR: '''qa''' - DONE
 ** '''GOAL''': Publicly accessible (not auth-protected), Tagged
 ** (Clarified with Product Owner: HTTP is fine, Ensure provisioned with admin and student users; both will already be done by dev release)
-** ucamrc would '''strongly recommend''' that there is something to indicate that '''"this is not production"''' somewhere in the page header - e.g. [https://github.com/CUL-DigitalServices/grasshopper-ui/issues/119 UI#119 Display the application name in the title]
+** Something to indicate that '''"this is not production"''': [https://github.com/CUL-DigitalServices/grasshopper-ui/issues/119 UI#119 Display the application name in the title]
 * Provision: '''Publicly accessible QA server''
 ** '''Friday 6th February''
 * PR: ''next...?''
@@ -23,20 +22,20 @@
 ! Status      !! PR     !! Description                  !! Notes               !! |-
 | Gone away?|| ?? || Check browser(?) bugs (seen in ucamrc Firefox but not on laptop?)            || Refresh sometimes needed:<br/> ReferenceError: _ is not defined<br/>gh.api.user.js:26<br/>Error: Load timeout for modules: gh.api!_unnormalized2,gh.api!<br/>http://requirejs.org/docs/errors.html#timeout ||-
 | -           || next      || - || - ||-
+| Implemented || -      || Enable swagger on tenant?      || Ask why it isn't already?   ||-
 | ---         || ---    || ---             ||    ---     ||-
 | ---         || ---    || '''TO BE SCHEDULED''' ||    ---     ||-
+| -           || -      || Support TestShib ||    -     ||-
+| -           || -      || Support real Raven/Shib ||    -     ||-
 | -           || -      || Allow robots to access ical if GCal won't fetch it - initial experiment on ec2 seems to show it will fetch it on 54-170-128-2 and 54-73-12-103? perhaps a previous fetch to robots when someone else owned it?? || Try to stop other data leaking ||-
-| -           || -      || Enable swagger on tenant?      || Ask why it isn't already?   ||-
 | -           || -      || Investigate using a beta subdomain of timetable.cam.ac.uk || esp for typekit<br/>unless Dev implement self-hosting the fonts temporarily.<br/>Also for shib? And later extra tenants eg API sandbox? ||-
 | -           || -      || Support Nightly Builds ||    -     ||-
-| -           || -      || Support TestShib ||    -     ||-
 | -           || -      || Stop puppet agent from running || does it only affect vagrant??  ||-
 | -           || -      || Support HTTPS (self-signed cert) ||    -     ||-
-| -           || -      || Support real Raven/Shib ||    -     ||-
-| -           || -      || Investigate moving to Ubuntu Precise to match Travis ||    -     ||-
-| -           || -      || Release via Travis/S3 bucket || This should also<br/>make use of the<br/>optimized build<br/>via grunt?     ||-
-| -           || -      || Support HTTPS (real cert) ||    -     ||-
 | -           || -      || Review and tighten security ||    -     ||-
+| -           || -      || Support HTTPS (real cert) ||    -     ||-
+| -           || -      || Release via Travis/S3 bucket || This should also<br/>make use of the<br/>optimized build<br/>via grunt?     ||-
+| -           || -      || Investigate moving to Ubuntu Precise to match Travis || not essential?  ||-
 | -           || -      || Support Multiple App servers / Load Balancing ||    '''BIG TASK'''     ||-
 | -           || -      || BUG: Vagrant on Windows 7 doesn't support symbolic links on shared folder so npm install fails ||    can be worked around     ||-
 |}
