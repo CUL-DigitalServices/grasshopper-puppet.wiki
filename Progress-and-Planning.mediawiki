@@ -41,6 +41,9 @@
 
 == Misc Detail for current work package ==
 '''(partly notes-to-self for ucamrc)'''
+
+  RedirectMatch Permanent (.*) https://nstreg.caret.cam.ac.uk$1
+
 {|
 ! Status      !! PR     !! Description                  !! Notes               !! |-
 | Implemented || dev    || Change "test" user to "student" ||    - ||-
